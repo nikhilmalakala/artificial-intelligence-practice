@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# LISP
+*.fasl
+*.lx64fsl
+
+# Prolog
+*.qlf
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
